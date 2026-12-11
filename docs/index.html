@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101713">
-  <meta name="description" content="Ahmad Mohammadi — view my resume and get in touch about backend development services.">
-  <title>Ahmad Mohammadi</title>
+  <meta name="description" content="Ahmad Mohammadi is a backend software engineer specializing in Go, distributed systems, real-time data pipelines, and cloud-native services.">
+  <title>Ahmad Mohammadi — Backend Software Engineer</title>
   <style>
     :root { color-scheme: dark; --bg:#101713; --panel:#17211b; --text:#edf3ed; --muted:#a8b7aa; --accent:#b7ef79; --line:#2c3b30; }
     * { box-sizing:border-box; }
@@ -32,6 +32,14 @@
     .card h3 { margin:0 0 8px; font-size:1.08rem; } .card p { color:var(--muted); margin:0; font-size:.95rem; }
     .resume { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
     .resume h3 { margin:0 0 10px; } .resume p { color:var(--muted); margin:.35rem 0; }
+    .experience-list { display:grid; gap:16px; }
+    .job { background:rgba(23,33,27,.82); border:1px solid var(--line); border-radius:12px; padding:24px; }
+    .job-top { display:flex; justify-content:space-between; gap:20px; align-items:baseline; flex-wrap:wrap; }
+    .job h3 { margin:0; font-size:1.2rem; } .job-meta { color:var(--accent); font-size:.94rem; }
+    .job p, .job li { color:var(--muted); } .job ul { padding-left:20px; margin:14px 0; }
+    .job li { padding:3px 0; } .job .tags { margin-top:16px; }
+    .education { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .contact-details { display:flex; gap:12px 24px; flex-wrap:wrap; color:var(--muted); margin:0 0 22px; }
     .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
     .tag { border:1px solid var(--line); border-radius:999px; padding:5px 11px; color:var(--muted); font-size:.88rem; }
     footer { border-top:1px solid var(--line); padding:28px 0 38px; color:var(--muted); font-size:.9rem; }
@@ -44,17 +52,18 @@
     <header>
       <a class="brand" href="#home">Ahmad Mohammadi</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="home" style="border:0">
-        <div class="eyebrow">Software Developer</div>
-        <h1>Thoughtful software<br><span>for real needs.</span></h1>
-        <p class="lead">I’m Ahmad Mohammadi. I help teams build and improve backend software, APIs, and service integrations.</p>
+        <div class="eyebrow">Backend Software Engineer · 8+ years</div>
+        <h1>Distributed systems.<br><span>Real-time impact.</span></h1>
+        <p class="lead">I design and build scalable microservices, event-driven platforms, and real-time data pipelines. My work spans Go, Python, Java, and cloud-native infrastructure, with a focus on performance, reliability, and clear operational insight.</p>
         <div class="actions">
-          <a class="button primary" href="../AhmadMohammadi.pdf" target="_blank" rel="noopener">View my resume</a>
+          <a class="button primary" href="../AhmadMohammadi.pdf" target="_blank" rel="noopener">Download resume</a>
+          <a class="button" href="#contact">Contact me</a>
           <a class="button" href="https://github.com/mohammadiahmad">GitHub</a>
           <a class="button" href="https://www.linkedin.com/in/ahmadm71/">LinkedIn</a>
         </div>
@@ -62,45 +71,83 @@
 
       <section id="about">
         <h2>About</h2>
-        <p class="intro">I’m a software developer who works on backend applications and the services that support them. See my resume for my experience, education, and technical background.</p>
+        <p class="intro">I’m a backend engineer with experience across marketplace systems, ride-hailing, promotions, chat, search, and analytics. At Careem, I helped build Apache Flink pipelines and marketplace health capabilities for real-time decision-making. Earlier, at Snapp and Sanay, I built and improved high-throughput microservices, APIs, event delivery, chat, search, and data-processing systems.</p>
       </section>
 
       <section id="services">
         <h2>Services</h2>
         <div class="grid">
-          <article class="card"><h3>Backend development</h3><p>Build and extend server side features to support your product and its users.</p></article>
-          <article class="card"><h3>API development</h3><p>Create and improve APIs that connect applications, services, and external platforms.</p></article>
-          <article class="card"><h3>Service integrations</h3><p>Connect existing systems and implement the flows that move data between them.</p></article>
-          <article class="card"><h3>Backend troubleshooting</h3><p>Investigate bugs and reliability issues, then make focused fixes to your application.</p></article>
-          <article class="card"><h3>Code review</h3><p>Review backend changes for maintainability, correctness, and practical improvement opportunities.</p></article>
-          <article class="card"><h3>Technical collaboration</h3><p>Work with your team to scope backend tasks and deliver them in manageable steps.</p></article>
+          <article class="card"><h3>Backend services and APIs</h3><p>Design and build production backend services, REST APIs, workers, and service migrations in Go, Python, and Java.</p></article>
+          <article class="card"><h3>Real-time data pipelines</h3><p>Develop event-driven streaming pipelines with Apache Flink and Kafka for live metrics, marketplace signals, and operational use cases.</p></article>
+          <article class="card"><h3>Distributed systems</h3><p>Build and improve microservices, asynchronous workflows, and message-driven architectures using Kafka, RabbitMQ, NATS, and SQS.</p></article>
+          <article class="card"><h3>Performance and scale</h3><p>Find bottlenecks and improve latency and throughput with caching, query optimization, parallelism, and data-store tuning.</p></article>
+          <article class="card"><h3>Observability and reliability</h3><p>Set up useful dashboards, metrics, and alerts for service health, latency, throughput, failures, and resource usage.</p></article>
+          <article class="card"><h3>Cloud-native delivery</h3><p>Support containerized services and delivery workflows with Kubernetes, Docker, Helm, Argo CD, and CI/CD.</p></article>
         </div>
       </section>
 
-      <section id="resume">
-        <h2>Resume</h2>
-        <div class="resume">
-          <div>
-            <h3>Resume</h3>
-            <p>My resume includes my experience, education, and technical background.</p>
-            <p><a class="button" href="../AhmadMohammadi.pdf" target="_blank" rel="noopener">Open resume PDF</a></p>
-          </div>
-          <div>
-            <h3>Profiles</h3>
-            <p>Find my work and professional profile online.</p>
-            <div class="actions" style="margin-top:16px"><a class="button" href="https://github.com/mohammadiahmad">GitHub</a><a class="button" href="https://www.linkedin.com/in/ahmadm71/">LinkedIn</a></div>
-          </div>
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="experience-list">
+          <article class="job">
+            <div class="job-top"><h3>Senior Software Engineer · Careem</h3><span class="job-meta">Jan 2024 – May 2026</span></div>
+            <p>Marketplace Health and Platform Engagement</p>
+            <ul>
+              <li>Built Apache Flink pipelines for dynamic merchant discovery radius, captain hotspots, busy merchant detection, and marketplace health indicators.</li>
+              <li>Connected streaming pipelines to machine learning predictions and built dashboards and alerts for latency, throughput, failures, and resource use.</li>
+              <li>Helped migrate legacy PHP services to Go, delivering promotion APIs and asynchronous workers for grocery and bulk promotions.</li>
+              <li>Improved Careem Plus promotion API responsiveness by parallelizing database queries and delivered backward-compatible payment promotion APIs.</li>
+            </ul>
+            <div class="tags"><span class="tag">Go</span><span class="tag">Java</span><span class="tag">Apache Flink</span><span class="tag">Kafka</span><span class="tag">Kubernetes</span><span class="tag">Redis</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Grafana</span><span class="tag">Dynatrace</span></div>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Software Engineer · Snapp</h3><span class="job-meta">Aug 2021 – Jan 2024</span></div>
+            <p>Worked across ride-hailing microservices, chat, messaging, and VoIP in a cross-functional team.</p>
+            <ul>
+              <li>Improved chat service response times through ACL caching and MongoDB sharding; redesigned parts of the chat REST API.</li>
+              <li>Delivered smart reply and chat safety features with the machine learning team, plus A/B testing support.</li>
+              <li>Built rate limiting and asynchronous request handling for push notifications, and contributed to Snapp VoIP design and implementation.</li>
+              <li>Optimized event delivery, troubleshot distributed service issues, and mentored new developers.</li>
+            </ul>
+            <div class="tags"><span class="tag">Go</span><span class="tag">Redis</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">NATS</span><span class="tag">Kafka</span><span class="tag">EMQX</span><span class="tag">RabbitMQ</span><span class="tag">Kubernetes</span><span class="tag">Argo CD</span><span class="tag">Prometheus</span></div>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Software Engineer · Sanay System Development</h3><span class="job-meta">Feb 2018 – Aug 2021</span></div>
+            <p>Built analytics, search, and data collection services.</p>
+            <ul>
+              <li>Developed Django REST APIs, scalable data pipelines, and task-queue based processing for analytics and collection systems.</li>
+              <li>Reduced search API response time by about 75% using a MySQL full-text index and improved analytics query accuracy and speed through data preprocessing.</li>
+              <li>Added caching for full-text search and split Elasticsearch workloads into time-based indices to improve query performance.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Django REST Framework</span><span class="tag">Redis</span><span class="tag">RabbitMQ</span><span class="tag">MySQL</span><span class="tag">Elasticsearch</span><span class="tag">Ansible</span></div>
+          </article>
         </div>
-        <p class="intro" style="margin-top:30px">Explore my projects on <a href="https://github.com/mohammadiahmad">GitHub</a>.</p>
+      </section>
+
+      <section id="skills">
+        <h2>Technical skills</h2>
+        <div class="resume">
+          <div><h3>Languages and data</h3><div class="tags"><span class="tag">Go</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Elasticsearch</span><span class="tag">MongoDB</span></div></div>
+          <div><h3>Streaming and infrastructure</h3><div class="tags"><span class="tag">Apache Flink</span><span class="tag">Kafka</span><span class="tag">RabbitMQ</span><span class="tag">NATS</span><span class="tag">EMQX</span><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">Argo CD</span><span class="tag">GitLab CI</span><span class="tag">Grafana</span><span class="tag">Prometheus</span><span class="tag">Dynatrace</span></div></div>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="education">
+          <article class="card"><h3>M.Sc. Computer Engineering</h3><p>University of Zanjan · 2015–2018</p><p>Thesis: Coordination game models for consumer-level smart-grid load shifting.</p></article>
+          <article class="card"><h3>B.Sc. Computer Engineering</h3><p>University of Zanjan · 2011–2015</p><p>Final project: Digital camera image encryption on FPGA.</p></article>
+        </div>
       </section>
 
       <section id="contact">
         <h2>Let’s talk</h2>
-        <p class="intro">Have a project in mind? Email me or contact me through LinkedIn.</p>
-        <div class="actions"><a class="button primary" href="mailto:cen.ahmadm@gmail.com">cen.ahmadm@gmail.com</a><a class="button" href="https://www.linkedin.com/in/ahmadm71/">LinkedIn</a><a class="button" href="https://github.com/mohammadiahmad">GitHub</a></div>
+        <p class="intro">Need help with backend architecture, streaming data, performance, or cloud-native delivery? Let’s talk.</p>
+        <div class="contact-details"><a href="mailto:cen.ahmadm@gmail.com">cen.ahmadm@gmail.com</a><a href="tel:+989198805900">+98 919 880 5900</a></div>
+        <div class="actions"><a class="button primary" href="mailto:cen.ahmadm@gmail.com">Email me</a><a class="button" href="https://www.linkedin.com/in/ahmadm71/">LinkedIn</a><a class="button" href="https://github.com/mohammadiahmad">GitHub</a><a class="button" href="../AhmadMohammadi.pdf" target="_blank" rel="noopener">Resume PDF</a></div>
       </section>
     </main>
-    <footer>© <span id="year">2026</span> Ahmad Mohammadi · Built for GitHub Pages</footer>
+    <footer>© 2026 Ahmad Mohammadi · Backend software engineer</footer>
   </div>
 </body>
 </html>
